@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1707424736 source:c:\users\sergh\desktop\coduwu\snake\main.cpp
+	<iostream>
+	<conio.h>
+	<windows.h>
+
